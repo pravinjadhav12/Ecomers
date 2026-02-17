@@ -1,0 +1,135 @@
+/* ----------------- Products Title ----------------- */
+.products-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1E1E1E; /* professional dark gray */
+  margin-top: 40px;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* ----------------- Search Input ----------------- */
+.mysearch,
+.mynotsearch {
+  border-radius: 30px;
+  padding: 12px 25px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  border: 1px solid hsl(0, 0%, 6%);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.mysearch:focus,
+.mynotsearch:focus {
+  outline: none;
+  border-color: #1E90FF;
+  box-shadow: 0 0 12px rgba(30, 144, 255, 0.4);
+}
+
+.bg-dark.mysearch {
+  background-color: #2C2C2C;
+  color: hsl(0, 2%, 10%);
+}
+
+.bg-light.mynotsearch {
+  background-color: #302929;
+  color: #333333;
+}
+
+/* ----------------- Cards ----------------- */
+.card {
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border: none;
+  background: #FFFFFF;
+}
+
+.bg-info.card {
+  background-color: #2C2C2C !important;
+  color: #EEEEEE;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  background-color: #FFFFFF;
+  padding: 20px;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+/* ----------------- Card Body ----------------- */
+.card-body {
+  padding: 20px;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #1E1E1E;
+}
+
+.card-text {
+  font-size: 15px;
+  color: #555555;
+  line-height: 1.5;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, opacity 0.4s ease;
+}
+
+.VisibleTrue .card-text {
+  max-height: 200px;
+  opacity: 1;
+}
+
+/* ----------------- Card Footer ----------------- */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  border-top
+}
+
+/* ----------------- Primary Button ----------------- */
+.btn-primary {
+  background: linear-gradient(90deg, #4CAF50, #28A745); /* Green gradient */
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(72, 180, 97, 0.3);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(72, 180, 97, 0.4);
+  background: linear-gradient(90deg, #28A745, #218838); /* darker on hover */
+}
+
+/* ----------------- Outline Button ----------------- */
+.btn-outline-primary {
+  border: 1.5px solid #FFC107; /* Amber border */
+  color: #FFC107;
+  background: transparent;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background: linear-gradient(90deg, #FFC107, #FFB300); /* Amber gradient */
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 193, 7, 0.3);
+}
